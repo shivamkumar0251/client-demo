@@ -4,8 +4,37 @@ Application repository for AI Workforce client demo deliveries.
 
 ## Stack
 
-Inspect this repository and extend it in place. Prefer the technologies already present after the first implementation lands.
+- Python standard library HTTP server
+- `unittest` for backend tests
 
 ## Run
 
-Documented start/test commands will live here once the application is implemented.
+Start the API locally:
+
+```bash
+python app.py
+```
+
+The server listens on `http://127.0.0.1:8000` by default.
+
+## Health endpoint
+
+Request:
+
+```bash
+curl http://127.0.0.1:8000/health
+```
+
+Response:
+
+```json
+{"status": "ok", "service": "client-demo"}
+```
+
+## Test
+
+Run the backend tests:
+
+```bash
+python -m unittest discover -s tests
+```
